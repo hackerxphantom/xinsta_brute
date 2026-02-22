@@ -1,5 +1,5 @@
 #bin/bash
-#Coded By HACKER XPHANTOM(XPH4N70M)
+#Coded By Hydra Strozzz
 #colours
 #####3#3#
 red='\033[1;31m'
@@ -20,15 +20,15 @@ fi
 echo 
 echo '
    
-__  ___           _            _                _       
-\ \/ (_)_ __  ___| |_ __ _    | |__  _ __ _   _| |_ ___ 
- \  /| | |_ \/ __| __/ _| |   | |_ \| |__| | | | __/ _ \
- /  \| | | | \__ \ || (_| |   | |_) | |  | |_| | ||  __/
-/_/\_\_|_| |_|___/\__\__,_|___|_.__/|_|   \__,_|\__\___|
-                         |_____| Hacker X Phantom 
+ ____  _             __        ___           _      
+| __ )| |_   _  ___  \ \      / / |__   __ _| | ___ 
+|  _ \| | | | |/ _ \  \ \ /\ / /| '_ \ / _` | |/ _ \
+| |_) | | |_| |  __/   \ V  V / | | | | (_| | |  __/
+|____/|_|\__,_|\___|    \_/\_/  |_| |_|\__,_|_|\___|
+                         |_____| Hydra Strozzz
 ' |lolcat
 printf "\n"
-printf "      \e[101m\e[1;77m  >>  Script By HACKER X PHANTOM(XPH4N70M) << \e[0m\n"
+printf "      \e[101m\e[1;77m  >>  Script By Hydra Strozzz << \e[0m\n"
 printf "\n"
 printf "      \e[100m\e[1;77m >>  JOIN US NOW : \e[1;77m https://bit.ly/3PV3S3r \e[100m\e[1;77m << \e[0m\n"
 printf "\n"
@@ -41,10 +41,10 @@ read -p $'\n\e[1;92m[\e[0m\e[1;77m*\e[0m\e[1;92m] Choose an option: \e[0m' optio
 
 
 if [[ $option == 1 || $option == 01 ]]; then
-cd /data/data/com.termux/files/home/xinsta_brute/10M-pass
+cd /data/data/com.termux/files/home/BlueWhale/10M-pass
 bash 10M-pass.sh
 elif [[ $option == 2 || $option == 02 ]]; then
-cd /data/data/com.termux/files/home/xinsta_brute/custom-pass
+cd /data/data/com.termux/files/home/BlueWhale/custom-pass
 bash custom-pass.sh
 elif [[ $option == 3 || $option == 03 ]]; then
 exit 1
